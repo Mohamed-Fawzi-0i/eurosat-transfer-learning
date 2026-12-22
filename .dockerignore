@@ -1,0 +1,12 @@
+.git
+.github
+data
+artifacts
+db
+docs/figures
+notebooks
+tests
+**/__pycache__
+*.pt
+*.db
+.venv

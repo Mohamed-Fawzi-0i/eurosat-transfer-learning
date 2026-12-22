@@ -1,0 +1,22 @@
+# data and model weights never belong in git
+data/
+artifacts/
+*.pt
+*.pth
+*.db
+*.sqlite3
+db/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/

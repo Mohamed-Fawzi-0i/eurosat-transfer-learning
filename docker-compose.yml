@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      MODEL_PATH: /app/artifacts/model.pt
+      DB_PATH: /app/db/predictions.db
+    volumes:
+      - ./artifacts:/app/artifacts:ro   # model.pt, produced by train.py
+      - ./db:/app/db                    # predictions.db survives restarts

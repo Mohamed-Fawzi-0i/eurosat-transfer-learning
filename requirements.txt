@@ -1,0 +1,11 @@
+# API runtime. The CPU-only torch wheels keep the Docker image ~5x smaller
+# than the default CUDA build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+fastapi==0.162.5
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+pillow==12.3.0
+numpy==2.2.6
+torch==2.14.1
+torchvision==0.29.2
